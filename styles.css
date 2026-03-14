@@ -86,6 +86,7 @@ footer > div {
 
 @media (max-width: 640px) {
     body {
+        background-image: url(resources/background-small.png);
         min-height: 100vh
     }
 
